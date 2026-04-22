@@ -1,0 +1,5 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="True">
+    <ui:TextField label="State Name" placeholder-text="filler text" binding-path="stateName" />
+    <ui:DropdownField label="Dropdown" name="ClassDropdownField" binding-path="className" />
+    <ui:Label binding-path="animationHash" style="-unity-text-align: upper-center;" />
+</ui:UXML>
